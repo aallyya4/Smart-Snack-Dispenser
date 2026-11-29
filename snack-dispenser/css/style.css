@@ -1,0 +1,8 @@
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/poppins-regular.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/poppins-semibold.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/fonts/poppins-bold.woff2) format('woff2')}
+html,body{margin:0;height:100%;background:#FFF3E5;overflow:hidden}
+body{font-family:'Poppins',system-ui,sans-serif}
+button{font-family:inherit}
+#stage{position:absolute;left:0;top:0;width:1440px;height:900px;transform-origin:0 0}
+input:focus{outline:3px solid #F28C38;outline-offset:2px}
