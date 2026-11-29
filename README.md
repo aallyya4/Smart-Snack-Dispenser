@@ -1,7 +1,7 @@
 # Smart Snack Dispenser
 
 ## Deskripsi
-Smart Snack Dispenser merupakan proyek IoT berupa dispenser makanan ringan otomatis yang memungkinkan pengguna memilih dan membeli camilan berdasarkan berat. Sistem dirancang untuk mempermudah transaksi serta membantu pemilik memantau ketersediaan stok.
+Smart Snack Dispenser merupakan proyek berbasis IoT berupa dispenser makanan ringan otomatis yang memungkinkan pengguna memilih dan membeli camilan berdasarkan berat. Sistem dirancang untuk mempermudah transaksi serta membantu pemilik memantau ketersediaan stok.
 
 ## Teknologi
 - ESP32
@@ -12,12 +12,11 @@ Smart Snack Dispenser merupakan proyek IoT berupa dispenser makanan ringan otoma
 - Web Interface
 
 ## Anggota Kelompok
-**Kelompok [Nama Kelompok]**
 
-1. [Nama Anggota 1] — [NIM]
-2. [Nama Anggota 2] — [NIM]
-3. [Nama Anggota 3] — [NIM]
-4. [Nama Anggota 4] — [NIM]
+1. **Aliza Alfarisi** — 123240035 
+2. **Sabrina Alya Fadhillah** — 123240196 
+3. **Anindya Yola Puspita** — 123240199 
+4. **Nahdia Izzadina** — 123240251 
 
 ## Fitur Utama
 - Pemilihan camilan melalui web.
@@ -25,4 +24,3 @@ Smart Snack Dispenser merupakan proyek IoT berupa dispenser makanan ringan otoma
 - Pemantauan stok menggunakan sensor.
 - Penyimpanan data transaksi melalui Firebase.
 - Notifikasi melalui Telegram.
-
